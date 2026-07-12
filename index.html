@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA — Minimalist & Timeless Apparel</title>
+  <meta name="description" content="Discover AURA, a boutique dedicated to minimalist silhouettes, natural linen fabrics, and neutral premium aesthetics. Explore our new arrivals and lookbook.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header" id="navbar">
+    <div class="nav-container">
+      <!-- Mobile Hamburger Button -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Logo -->
+      <a href="#" class="logo">AURA</a>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#shop" class="nav-link">Shop</a>
+        <a href="#lookbook" class="nav-link">Lookbook</a>
+        <a href="#newsletter" class="nav-link">Subscribe</a>
+      </nav>
+
+      <!-- Action Icons -->
+      <div class="nav-actions">
+        <!-- Search SVG Icon -->
+        <button class="nav-icon" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+        <!-- Account SVG Icon -->
+        <button class="nav-icon" aria-label="Account">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+        <!-- Cart SVG Icon -->
+        <button class="nav-icon" aria-label="Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Screen Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="images/hero.png" alt="AURA Summer Linen Collection Editorial Banner">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-subtitle">Summer Resort '26</span>
+        <h1 class="hero-title">The Art of Minimalist Simplicity</h1>
+        <a href="#shop" class="hero-cta">
+          Explore Collection
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="section container new-arrivals" id="shop">
+      <div class="section-header reveal">
+        <span class="section-subtitle">The Latest Pieces</span>
+        <h2 class="section-title">New Arrivals</h2>
+      </div>
+
+      <div class="arrivals-grid">
+        <!-- Product 1 -->
+        <article class="product-card reveal delay-1">
+          <div class="product-image-container">
+            <span class="product-badge">New</span>
+            <img src="images/arrival_1.png" alt="Classic neutral linen trench coat" class="product-image">
+            <div class="product-quick-add">
+              <div class="size-selector">
+                <button class="size-btn">S</button>
+                <button class="size-btn">M</button>
+                <button class="size-btn">L</button>
+              </div>
+              <button class="add-to-cart-btn">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Outerwear</span>
+            <h3 class="product-title">Linen Trench Coat</h3>
+            <span class="product-price">$240.00</span>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card reveal delay-2">
+          <div class="product-image-container">
+            <img src="images/arrival_2.png" alt="Premium knitted beige summer top" class="product-image">
+            <div class="product-quick-add">
+              <div class="size-selector">
+                <button class="size-btn">XS</button>
+                <button class="size-btn">S</button>
+                <button class="size-btn">M</button>
+                <button class="size-btn">L</button>
+              </div>
+              <button class="add-to-cart-btn">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Tops</span>
+            <h3 class="product-title">Beige Knit Top</h3>
+            <span class="product-price">$110.00</span>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card reveal delay-3">
+          <div class="product-image-container">
+            <img src="images/arrival_3.png" alt="Tailored off-white linen trousers" class="product-image">
+            <div class="product-quick-add">
+              <div class="size-selector">
+                <button class="size-btn">34</button>
+                <button class="size-btn">36</button>
+                <button class="size-btn">38</button>
+                <button class="size-btn">40</button>
+              </div>
+              <button class="add-to-cart-btn">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Trousers</span>
+            <h3 class="product-title">Linen Tailored Pants</h3>
+            <span class="product-price">$160.00</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section class="section lookbook" id="lookbook">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Summer In Provence</span>
+          <h2 class="section-title">The Lookbook</h2>
+        </div>
+
+        <div class="lookbook-grid">
+          <!-- Asymmetrical Left - Main Editorial Image with Hotspots -->
+          <div class="lookbook-left reveal">
+            <div class="lookbook-image-wrap">
+              <img src="images/lookbook_1.png" alt="Model walking in European sunlit street, styled in AURA resortwear" class="lookbook-img">
+              
+              <!-- Hotspot 1 (Trench/Top) -->
+              <div class="hotspot hotspot-1">
+                <div class="hotspot-dot"></div>
+                <div class="hotspot-popover">
+                  <h4 class="popover-title">Linen Trench Coat</h4>
+                  <p class="popover-price">$240.00</p>
+                  <a href="#shop" class="popover-link">View Detail</a>
+                </div>
+              </div>
+
+              <!-- Hotspot 2 (Trousers) -->
+              <div class="hotspot hotspot-2">
+                <div class="hotspot-dot"></div>
+                <div class="hotspot-popover">
+                  <h4 class="popover-title">Linen Tailored Pants</h4>
+                  <p class="popover-price">$160.00</p>
+                  <a href="#shop" class="popover-link">View Detail</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Asymmetrical Right - Narrative Quote & Detail Image -->
+          <div class="lookbook-right reveal delay-2">
+            <blockquote class="lookbook-quote">
+              "We believe fashion should be a quiet companion to your individuality. Every thread is selected to offer structure, breathability, and natural luxury."
+            </blockquote>
+            <p class="lookbook-desc">
+              Inspired by the slow rhythms of Mediterranean summers, the collection captures sun-bleached hues, relaxed silhouettes, and textures that soften beautifully with age.
+            </p>
+            <div class="lookbook-image-wrap">
+              <img src="images/lookbook_2.png" alt="Minimal detail shot of leather bag and golden accessories" class="lookbook-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Sign-Up Section -->
+    <section class="section container newsletter" id="newsletter">
+      <div class="newsletter-box reveal">
+        <h2 class="newsletter-title">Subscribe to the Journal</h2>
+        <p class="newsletter-desc">Receive seasonal lookbooks, early access previews, and curated styling notes straight to your inbox.</p>
+        
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="input-group">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder=" " required>
+            <label for="newsletter-email" class="floating-label">Your Email Address</label>
+          </div>
+          <button type="submit" class="newsletter-submit">
+            Subscribe
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
+        </form>
+        <div class="newsletter-message" id="newsletter-message"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <span class="footer-logo">AURA</span>
+          <p>Carefully curated wardrobe staples designed for longevity, refined comfort, and elegant minimalism.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Pinterest">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22a9 9 0 0 1-2.8-6.2C5.2 12.5 7.8 9 11 9c1.6 0 3 .8 3.5 2 .7 2.6-1.5 4.8-1.5 7.3 0 1 .6 1.7 1.5 1.7 2.7 0 4.8-3.1 4.8-7.5 0-4-3-6.5-7.5-6.5C7.2 6 5 9.5 5 13c0 1.2.4 2.3 1.2 2.8.2.1.2.2.1.5-.1.3-.3.8-.4 1-.1.2-.2.2-.4.1-1.2-.6-1.8-2-1.8-3.9 0-4.6 3.8-9 9.5-9 5.2 0 8.8 3.6 8.8 8.2 0 5.4-3.1 9.3-7.5 9.3-1.5 0-2.8-.8-3.3-1.8 0 0-.8 3.2-1 3.9-.3 1-1.1 2.2-1.6 3.1z"></path></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+          <h4 class="footer-col-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#shop">New Arrivals</a></li>
+            <li><a href="#">Linen Basics</a></li>
+            <li><a href="#">Outerwear</a></li>
+            <li><a href="#">Tailored Sets</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+          <h4 class="footer-col-title">Journal</h4>
+          <ul class="footer-links">
+            <li><a href="#lookbook">Provence Resort</a></li>
+            <li><a href="#">Sourcing Linen</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Sizing Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div>
+          <h4 class="footer-col-title">Help</h4>
+          <ul class="footer-links">
+            <li><a href="#">Track Orders</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Care Guide</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 AURA. All rights reserved.</p>
+        <button class="scroll-top" id="scroll-top-btn">
+          Back to Top
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
